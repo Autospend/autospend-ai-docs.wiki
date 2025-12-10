@@ -2,8 +2,12 @@
 
 ### Authentication
 
-### Access
+### Accessing the server
 
-### Available Tools
+### Tools
 
 # AI Agent
+
+### Authentication
+
+### Endpoints
