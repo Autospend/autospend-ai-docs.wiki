@@ -38,7 +38,8 @@ The MCP Inspector is a simple application for connecting to the MCP server and i
 
 Follow the MCP Inspector documentation described [here](https://github.com/modelcontextprotocol/inspector) to set it up locally.
 
-<img width="1728" height="959" alt="Screenshot 2025-12-10 at 8 33 39 AM" src="https://github.com/user-attachments/assets/e56301c9-1936-4f91-b122-d9f7cc2809c6" />
+<img width="1800" alt="Screenshot 2025-12-10 at 8 33 39 AM" src="https://github.com/user-attachments/assets/e56301c9-1936-4f91-b122-d9f7cc2809c6" />
+
 
 **Using Claude Desktop application to communicate with the MCP server**
 
