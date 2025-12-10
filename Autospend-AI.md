@@ -4,7 +4,7 @@ This documentation covers the various aspects of both the Autospend MCP Server a
 
 # MCP Server
 
-This is an API service built on the [MCP protocol](https://modelcontextprotocol.info/docs/introduction) using the [MCP SDK](https://github.com/modelcontextprotocol/python-sdk) and deployed behind a Starlette application.
+This is an API service built on the [MCP protocol](https://modelcontextprotocol.info/docs/introduction) using the [Python MCP SDK](https://github.com/modelcontextprotocol/python-sdk) and deployed behind a Starlette application.
 
 ### Authentication
 
