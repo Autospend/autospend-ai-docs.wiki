@@ -1,4 +1,4 @@
-## MCP Server
+# MCP Server
 
 ### Authentication
 
@@ -6,4 +6,4 @@
 
 ### Available Tools
 
-## AI Agent
+# AI Agent
