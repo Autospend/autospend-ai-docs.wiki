@@ -26,23 +26,54 @@ Authentication requires an access token issued by the Autospend API. You can obt
 
 ### Accessing the server
 
-Production URL: `Not yet available (coming soon)`
+**Production URL:** `Not yet available (coming soon)`
 
-Staging URL: https://rmprdycbfd.us-east-2.awsapprunner.com
+**Staging URL:** https://rmprdycbfd.us-east-2.awsapprunner.com
 
 There are several MCP client applications that can communicate with the MCP server, but this documentation covers only the MCP Inspector and the Claude Desktop application.
 
 **Using MCP Inspector to communicate with the MCP server**
 
-The MCP Inspector is a simple application for connecting to the MCP server and inspecting the features it exposes.
+The MCP Inspector is a simple application for connecting to the MCP server and inspecting the features (tools) it exposes.
 
 Follow the MCP Inspector documentation described [here](https://github.com/modelcontextprotocol/inspector) to set it up locally.
 
 <img width="1800" alt="Screenshot 2025-12-10 at 8 33 39 AM" src="https://github.com/user-attachments/assets/e56301c9-1936-4f91-b122-d9f7cc2809c6" />
-
+<br><br>
 
 **Using Claude Desktop application to communicate with the MCP server**
 
+To get started, download and install the Claude Desktop application from [here](https://claude.com/download). Once installed, launch the application to ensure it communicates with the model correctly, then update the Claude desktop configuration file with the Autospend MCP server details.
+
+To access the Claude configuration file, go to: `User` > `Settings` > `Developer` > Edit Config, then open the `claude_desktop_config.json` file in your editor.
+
+Add the following under the mcpServers section of the configuration file, or create the section if it does not exist:
+```json
+{
+    "mcpServers": {
+        "Autospend MCP": {
+            "command": "npx",
+            "env": { "AUTH_HEADER": "Bearer <autospend-api-issued-token>" },
+            "args": [
+                "-y",
+                "mcp-remote@latest",
+                "https://rmprdycbfd.us-east-2.awsapprunner.com/mcp/",
+                "--allow-http",
+                "--debug",
+                "--header",
+                "Authorization:${AUTH_HEADER}"
+            ]  
+        }
+    }
+}
+```
+
+Once you have updated the configuration file, close Claude Desktop and reopen it. You should now be able to use the tools provided by the MCP server.
+
+_The screen recording below demonstrates communication with the Autospend MCP server in Claude Desktop._
+
+https://github.com/user-attachments/assets/fbcc415e-bd41-4935-b856-4cfab07d4f39
+<br><br>
 
 ### Available Tools
 
