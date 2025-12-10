@@ -10,7 +10,7 @@ This is an API service built on the [MCP protocol](https://modelcontextprotocol.
 
 The MCP SDK includes OAuth 2.0 support, but this Autospend MCP server does not implement it.
 
-Authentication requires an access token issued by the Autospend API. You can obtain this token from the API’s login endpoint using an email, password, and an OTP if it’s enabled.
+Authentication requires an access token issued by the Autospend API. You can obtain this token from the API’s login endpoint, which requires an email, a password, and an OTP if it’s enabled.
 
 ### Accessing the server
 
