@@ -2,6 +2,16 @@
 
 This documentation covers the various aspects of both the Autospend MCP Server and the Autospend AI Agent.
 
+# Agent
+
+### Authentication
+
+_The documentation for this section is coming soon_
+
+### Available Endpoints
+
+_The documentation for this section is coming soon_
+
 # MCP Server
 
 This is an API service built on the [MCP protocol](https://modelcontextprotocol.info/docs/introduction) using the [Python MCP SDK](https://github.com/modelcontextprotocol/python-sdk) and deployed behind a Starlette application on AWS App Runner.
@@ -75,15 +85,5 @@ _The screen recording below demonstrates communication with the Autospend MCP se
 https://github.com/user-attachments/assets/fbcc415e-bd41-4935-b856-4cfab07d4f39
 
 ### Available Tools
-
-_The documentation for this section is coming soon_
-
-# AI Agent
-
-### Authentication
-
-_The documentation for this section is coming soon_
-
-### Available Endpoints
 
 _The documentation for this section is coming soon_
