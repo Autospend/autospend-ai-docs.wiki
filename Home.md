@@ -1,1 +1,9 @@
-Welcome to the autospend-ai-docs wiki!
+# Autospend MCP Server
+
+## Authentication
+
+## Access
+
+## Available Tools
+
+# Autospend AI Agent
