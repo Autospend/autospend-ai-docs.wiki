@@ -8,7 +8,7 @@ This documentation covers the various aspects of both the Autospend MCP Server a
 
 _The documentation for this section is coming soon_
 
-### Available Endpoints
+### Endpoints Overview
 
 _The documentation for this section is coming soon_
 
