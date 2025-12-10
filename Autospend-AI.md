@@ -1,4 +1,4 @@
-# Autospend MCP Server
+# MCP Server
 
 ## Authentication
 
@@ -6,4 +6,4 @@
 
 ## Available Tools
 
-# Autospend AI Agent
+# AI Agent
