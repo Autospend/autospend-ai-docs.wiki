@@ -1,14 +1,16 @@
 # Introduction
 
-_The documentation for this section is coming soon_
+This documentation covers the various aspects of both the Autospend MCP Server and the Autospend AI Agent (Assistant).
 
 # MCP Server
 
-_The documentation for this section is coming soon_
+This is an API service built on the [MCP protocol](https://modelcontextprotocol.info/docs/introduction) using the [MCP SDK](https://github.com/modelcontextprotocol/python-sdk) and deployed behind a Starlette application.
 
 ## Authentication
 
-_The documentation for this section is coming soon_
+The MCP SDK includes OAuth 2.0 support, but this Autospend MCP server does not implement it.
+
+Authentication requires an access token issued by the Autospend API. You can obtain this token from the API’s login endpoint using an email, password, and an OTP if it’s enabled.
 
 ## Accessing the server
 
