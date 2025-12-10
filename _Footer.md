@@ -1,0 +1,1 @@
+2026 © All rights reserved — Autospend AI
