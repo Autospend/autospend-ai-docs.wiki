@@ -36,9 +36,9 @@ Authentication requires an access token issued by the Autospend API. You can obt
 
 ### Accessing the server
 
-**Production URL:** `Not yet available (coming soon)`
+*Production URL:* `Not yet available (coming soon)`
 
-**Staging URL:** https://rmprdycbfd.us-east-2.awsapprunner.com
+*Staging URL:* https://rmprdycbfd.us-east-2.awsapprunner.com
 
 There are several MCP client applications that can communicate with the MCP server, but this documentation covers only the MCP Inspector and the Claude Desktop application.
 
@@ -80,7 +80,7 @@ Add the following under the mcpServers section of the configuration file, or cre
 
 Once you have updated the configuration file, close Claude Desktop and reopen it. You should now be able to use the tools provided by the MCP server.
 
-_The screen recording below demonstrates communication with the Autospend MCP server in Claude Desktop._
+> The screen recording below demonstrates communication with the Autospend MCP server in Claude Desktop.
 
 https://github.com/user-attachments/assets/fbcc415e-bd41-4935-b856-4cfab07d4f39
 
