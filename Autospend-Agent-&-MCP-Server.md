@@ -84,6 +84,6 @@ _The screen recording below demonstrates communication with the Autospend MCP se
 
 https://github.com/user-attachments/assets/fbcc415e-bd41-4935-b856-4cfab07d4f39
 
-### Available Tools
+### Tools Overview
 
 _The documentation for this section is coming soon_
