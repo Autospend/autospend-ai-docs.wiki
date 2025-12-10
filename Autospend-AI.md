@@ -1,9 +1,9 @@
-# MCP Server
+## MCP Server
 
-## Authentication
+### Authentication
 
-## Access
+### Access
 
-## Available Tools
+### Available Tools
 
-# AI Agent
+## AI Agent
