@@ -75,7 +75,7 @@ Request Body (JSON)
 
 ```json
 {
-    "chat_ids": "array<uuid>"
+    "chat_ids": "Array<UUID>"
 }
 ```
 
