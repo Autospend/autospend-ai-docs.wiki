@@ -32,20 +32,15 @@ Request Body (JSON)
 
 ### Endpoints Overview
 
-**1. Invoke the Autospend agent**
+**1. Fetch all chat sessions**
 
-`POST <base-url>/agent/call`
+`GET <base-url>/chats`
 
-Request Body (JSON)
+**2. Fetch a chat session**
 
-```json
-{
-  "prompt": "<string>",
-  "chat_id": "<uuid>"
-}
-```
+`GET <base-url>/chats/<id:uuid>`
 
-**2. Create a chat session**
+**3. Create a chat session**
 
 `POST <base-url>/chats`
 
@@ -57,15 +52,7 @@ Request Body (JSON)
 }
 ```
 
-**3. Fetch all chat sessions**
-
-`GET <base-url>/chats`
-
-**4. Fetch a chat session**
-
-`GET <base-url>/chats/<id:uuid>`
-
-**5. Update a chat session title**
+**4. Update a chat session title**
 
 `PATCH <base-url>/chats/<id:uuid>/title`
 
@@ -77,7 +64,7 @@ Request Body (JSON)
 }
 ```
 
-**6. Delete one or more a chat sessions**
+**5. Delete one or more a chat sessions**
 
 `DELETE <base-url>/chats`
 
@@ -86,6 +73,19 @@ Request Body (JSON)
 ```json
 {
     "chat_ids": "Array<UUID>"
+}
+```
+
+**6. Invoke the Autospend agent**
+
+`POST <base-url>/agent/call`
+
+Request Body (JSON)
+
+```json
+{
+  "prompt": "<string>",
+  "chat_id": "<uuid>"
 }
 ```
 
