@@ -7,6 +7,7 @@ This documentation covers the various aspects of both the Autospend MCP Server a
 Authentication for both the AI Agent and the MCP server requires an access token issued by the Autospend API. You obtain this token from the API’s login endpoint, which takes an email, a password, and an OTP if one is enabled.
 
 Autospend API URL (`staging`): https://devapi.autospend.ai
+
 Autospend API URL (`production`): https://api.autospend.ai
 
 `POST <base-url>/users/login`
