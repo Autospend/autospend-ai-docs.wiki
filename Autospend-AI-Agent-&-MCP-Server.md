@@ -2,15 +2,16 @@
 
 This documentation covers the various aspects of both the Autospend MCP Server and the Autospend AI Agent.
 
-# Agent
+# Authentication
 
-### Authentication
+Authentication for both the AI Agent and the MCP server requires an access token issued by the Autospend API. You obtain this token from the API’s login endpoint, which takes an email, a password, and an OTP if one is enabled.
 
-This requires an access token issued by the Autospend API. You can obtain this token from the API’s login endpoint, which requires an email, a password, and an OTP if it’s enabled.
+Autospend API URL (`staging`): https://devapi.autospend.ai
+Autospend API URL (`production`): https://api.autospend.ai
 
-**POST** https://devapi.autospend.ai/users/login
+`POST <base-url>/users/login`
 
-`Request Body (JSON)`
+Request Body (JSON)
 
 ```json
 {
@@ -20,11 +21,19 @@ This requires an access token issued by the Autospend API. You can obtain this t
 }
 ```
 
+# AI Agent
+
+### Accessing the server
+
+*Production URL:* `Not yet available (coming soon)`
+
+*Staging URL:* https://3hmvn24jej.us-east-2.awsapprunner.com
+
 ### Endpoints Overview
 
 **1. Invoke the Autospend agent**
 
-`POST /agent/call`
+`POST <base-url>/agent/call`
 
 Request Body (JSON)
 
@@ -37,7 +46,7 @@ Request Body (JSON)
 
 **2. Create a chat session**
 
-`POST /chats`
+`POST <base-url>/chats`
 
 Request Body (JSON)
 
@@ -49,15 +58,15 @@ Request Body (JSON)
 
 **3. Fetch all chat sessions**
 
-`GET /chats`
+`GET <base-url>/chats`
 
 **4. Fetch a chat session**
 
-`GET /chats/<id:uuid>`
+`GET <base-url>/chats/<id:uuid>`
 
 **5. Update a chat session title**
 
-`PATCH /chats/<id:uuid>/title`
+`PATCH <base-url>/chats/<id:uuid>/title`
 
 Request Body (JSON)
 
@@ -69,7 +78,7 @@ Request Body (JSON)
 
 **6. Delete one or more a chat sessions**
 
-`DELETE /chats`
+`DELETE <base-url>/chats`
 
 Request Body (JSON)
 
@@ -82,24 +91,6 @@ Request Body (JSON)
 # MCP Server
 
 This is an API service built on the [MCP protocol](https://modelcontextprotocol.info/docs/introduction) using the [Python MCP SDK](https://github.com/modelcontextprotocol/python-sdk) and deployed behind a Starlette application on AWS App Runner.
-
-### Authentication
-
-The MCP SDK includes OAuth 2.0 support, but this Autospend MCP server does not implement it.
-
-Authentication requires an access token issued by the Autospend API. You can obtain this token from the API’s login endpoint, which requires an email, a password, and an OTP if it’s enabled.
-
-**POST** https://devapi.autospend.ai/users/login
-
-`Request Body (JSON)`
-
-```json
-{
-    "email": "<string>",
-    "password": "<string>",
-    "otp_code": "^/\d{6}/$",
-}
-```
 
 ### Accessing the server
 
