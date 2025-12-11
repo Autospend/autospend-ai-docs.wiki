@@ -16,23 +16,68 @@ This requires an access token issued by the Autospend API. You can obtain this t
 {
     "email": "<string>",
     "password": "<string>",
-    "otp_code": "^/\d{6}/$",
+    "otp_code": "^/\d{6}/$"
 }
 ```
 
 ### Endpoints Overview
 
-`POST` <base-url>/agent/call : Invoke the agent { prompt: ..., chat_id: ... }
+**1. Invoke the Autospend agent**
 
-`POST` <base-url>/chats : Create chat { title: ... }
+`POST /agent/call`
 
-`DELETE` <base-url>/chats : One or more chats { chat_ids: [...] }
+Request Body (JSON)
 
-`PATCH` <base-url>/chats/<id>/title { title: ... }
+```json
+{
+  "prompt": "<string>",
+  "chat_id": "<uuid>"
+}
+```
 
-`GET` <base-url>/chats
+**2. Create a chat session**
 
-`GET` <base-url>/chats/<id>
+`POST /chats`
+
+Request Body (JSON)
+
+```json
+{
+  "title": "<string>"
+}
+```
+
+**3. Fetch all chat sessions**
+
+`GET /chats`
+
+**4. Fetch a chat session**
+
+`GET /chats/<id:uuid>`
+
+**5. Update a chat session title**
+
+`PATCH /chats/<id:uuid>/title`
+
+Request Body (JSON)
+
+```json
+{
+    "title": "<string>"
+}
+```
+
+**6. Delete one or more a chat sessions**
+
+`DELETE /chats`
+
+Request Body (JSON)
+
+```json
+{
+    "chat_ids": "array<uuid>"
+}
+```
 
 # MCP Server
 
