@@ -6,11 +6,33 @@ This documentation covers the various aspects of both the Autospend MCP Server a
 
 ### Authentication
 
-_The documentation for this section is coming soon_
+This requires an access token issued by the Autospend API. You can obtain this token from the API’s login endpoint, which requires an email, a password, and an OTP if it’s enabled.
+
+**POST** https://devapi.autospend.ai/users/login
+
+`Request Body (JSON)`
+
+```json
+{
+    "email": "<string>",
+    "password": "<string>",
+    "otp_code": "^/\d{6}/$",
+}
+```
 
 ### Endpoints Overview
 
-_The documentation for this section is coming soon_
+`POST` <base-url>/agent/call
+
+`POST` <base-url>/chats
+
+`DELETE` <base-url>/chats/<id>
+
+`PATCH` <base-url>/chats/<id>
+
+`GET` <base-url>/chats
+
+`GET` <base-url>/chats/<id>
 
 # MCP Server
 
