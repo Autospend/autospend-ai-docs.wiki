@@ -22,13 +22,13 @@ This requires an access token issued by the Autospend API. You can obtain this t
 
 ### Endpoints Overview
 
-`POST` <base-url>/agent/call
+`POST` <base-url>/agent/call : Invoke the agent { prompt: ..., chat_id: ... }
 
-`POST` <base-url>/chats
+`POST` <base-url>/chats : Create chat { title: ... }
 
-`DELETE` <base-url>/chats/<id>
+`DELETE` <base-url>/chats : One or more chats { chat_ids: [...] }
 
-`PATCH` <base-url>/chats/<id>
+`PATCH` <base-url>/chats/<id>/title { title: ... }
 
 `GET` <base-url>/chats
 
