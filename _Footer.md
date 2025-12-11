@@ -1,1 +1,1 @@
-2026 © All rights reserved — Autospend AI
+© 2026 Autospend AI. All rights reserved.
