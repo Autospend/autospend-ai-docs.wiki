@@ -86,11 +86,11 @@ https://github.com/user-attachments/assets/fbcc415e-bd41-4935-b856-4cfab07d4f39
 
 ### Tools Index
 
-|Base|2FA|Transactions|Withdrawals|Deposits|Cards|
-|----|---|------------|-----|-----------|--------|
-|fetch_user_wallet_tool|verify_2fa_tool|fetch_transaction_tool|fetch_withdrawal_quote_tool|fetch_ngn_deposit_account_tool|fetch_cards_tool|
-|fetch_user_profile_tool|disable_2fa_tool||initiate_withdrawal_tool|fetch_usd_deposit_account_tool|create_card_tool|
-|lookup_user_full_name_tool|fetch_2fa_setup_data_tool|||fetch_crypto_deposit_wallet_tool|lock_card_tool|
-|set_user_autospend_tag_tool||||request_ngn_deposit_account_tool|activate_card_tool|
-|||||request_usd_deposit_account_tool|update_card_pin_tool|
-||||||fetch_card_pan_cvc_tool|
+|2FA|Transactions|Withdrawals|Deposits|Cards|Others|
+|---|------------|-----|-----------|--------|------|
+|verify_2fa_tool|fetch_transaction_tool|fetch_withdrawal_quote_tool|fetch_ngn_deposit_account_tool|fetch_cards_tool|fetch_user_wallet_tool|
+|disable_2fa_tool||initiate_withdrawal_tool|fetch_usd_deposit_account_tool|create_card_tool|fetch_user_profile_tool|
+|fetch_2fa_setup_data_tool|||fetch_crypto_deposit_wallet_tool|lock_card_tool|lookup_user_full_name_tool|
+||||request_ngn_deposit_account_tool|activate_card_tool|set_user_autospend_tag_tool|
+||||request_usd_deposit_account_tool|update_card_pin_tool||
+|||||fetch_card_pan_cvc_tool||
