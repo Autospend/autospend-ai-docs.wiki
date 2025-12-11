@@ -24,7 +24,7 @@ Request Body (JSON)
 
 # AI Agent
 
-This is an API service built deployed behind a FastAPI application on AWS App Runner.
+This is an API service built using the FastAPI framework and deployed to AWS App Runner.
 
 ### Accessing the server
 
