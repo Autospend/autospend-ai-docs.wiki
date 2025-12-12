@@ -30,7 +30,7 @@ This is an API service built using the FastAPI framework and deployed to AWS App
 
 *Production URL:* `Not yet available (coming soon)`
 
-*Staging URL:* ???
+*Staging URL:* https://2adicwtm5t.us-east-2.awsapprunner.com
 
 ### Endpoints Overview
 
