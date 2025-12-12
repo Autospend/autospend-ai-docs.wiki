@@ -36,15 +36,44 @@ This is an API service built using the FastAPI framework and deployed to AWS App
 
 **1. Fetch all chat sessions**
 
-`GET <base-url>/chats`
+`GET <base-url>/api/chats`
+
+Example Response Body (JSON)
+
+```json
+{
+    "data": {
+        "id": "c83b777a-8fe5-44e3-957f-0ba8726c8f9d",
+        "title": "Making decisions fast",
+        "created_at": "2025-12-12T09:31:38.643137Z"
+    },
+    "warnings": [],
+    "failures": []
+}
+```
 
 **2. Fetch a chat session**
 
-`GET <base-url>/chats/<id:uuid>`
+`GET <base-url>/api/chats/<id:uuid>`
+
+Example Response Body (JSON)
+
+```json
+{
+    "data": {
+        "id": "c83b777a-8fe5-44e3-957f-0ba8726c8f9d",
+        "title": "Making decisions fast",
+        "created_at": "2025-12-12T09:31:38.643137Z",
+        "tokens": []
+    },
+    "warnings": [],
+    "failures": []
+}
+```
 
 **3. Create a chat session**
 
-`POST <base-url>/chats`
+`POST <base-url>/api/chats`
 
 Request Body (JSON)
 
@@ -54,9 +83,24 @@ Request Body (JSON)
 }
 ```
 
+Example Response Body (JSON)
+
+```json
+{
+    "data": {
+        "id": "c83b777a-8fe5-44e3-957f-0ba8726c8f9d",
+        "title": "Making decisions fast",
+        "created_at": "2025-12-12T09:31:38.643137Z",
+        "tokens": []
+    },
+    "warnings": [],
+    "failures": []
+}
+```
+
 **4. Update a chat session title**
 
-`PATCH <base-url>/chats/<id:uuid>/title`
+`PATCH <base-url>/api/chats/<id:uuid>/title`
 
 Request Body (JSON)
 
@@ -66,15 +110,40 @@ Request Body (JSON)
 }
 ```
 
+Example Response Body (JSON)
+
+```json
+{
+    "data": {
+        "id": "c83b777a-8fe5-44e3-957f-0ba8726c8f9d",
+        "title": "New title for the chat",
+        "created_at": "2025-12-12T09:31:38.643137Z",
+        "tokens": []
+    },
+    "warnings": [],
+    "failures": []
+}
+```
+
 **5. Delete one or more a chat sessions**
 
-`DELETE <base-url>/chats`
+`DELETE <base-url>/api/chats`
 
 Request Body (JSON)
 
 ```json
 {
     "chat_ids": "Array<UUID>"
+}
+```
+
+Example Response Body (JSON)
+
+```json
+{
+    "data": true,
+    "warnings": [],
+    "failures": []
 }
 ```
 
