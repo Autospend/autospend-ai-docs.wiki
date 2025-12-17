@@ -64,7 +64,13 @@ Example Response Body (JSON)
         "id": "c83b777a-8fe5-44e3-957f-0ba8726c8f9d",
         "title": "Making decisions fast",
         "created_at": "2025-12-12T09:31:38.643137Z",
-        "tokens": []
+        "tokens": [
+            {
+                "type": "text",
+                "role": "agent",
+                "value": "Hello!",
+            }
+        ]
     },
     "warnings": [],
     "failures": []
@@ -90,14 +96,7 @@ Example Response Body (JSON)
     "data": {
         "id": "c83b777a-8fe5-44e3-957f-0ba8726c8f9d",
         "title": "Making decisions fast",
-        "created_at": "2025-12-12T09:31:38.643137Z",
-        "tokens": [
-            {
-                "type": "text",
-                "role": "agent",
-                "value": "Hello!",
-            }
-        ]
+        "created_at": "2025-12-12T09:31:38.643137Z"
     },
     "warnings": [],
     "failures": []
