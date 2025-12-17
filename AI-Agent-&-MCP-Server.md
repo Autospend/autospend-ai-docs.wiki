@@ -165,7 +165,7 @@ Request Body (JSON)
 }
 ```
 
-Response Body (Stream<JSON>)
+Response Body (Stream[jsonlines])
 
 ```json
 
