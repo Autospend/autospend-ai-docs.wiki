@@ -28,9 +28,9 @@ This is an API service built using the FastAPI framework and deployed to AWS App
 
 ### Accessing the server
 
-*Production URL:* `Not yet available (coming soon)`
-
 *Staging URL:* https://2adicwtm5t.us-east-2.awsapprunner.com
+
+*Production URL:* https://yuc3rfhvqq.us-east-2.awsapprunner.com
 
 ### Endpoints Overview
 
@@ -172,9 +172,9 @@ This is an API service built on the [MCP protocol](https://modelcontextprotocol.
 
 ### Accessing the server
 
-*Production URL:* https://dqknemxmwb.us-east-2.awsapprunner.com
-
 *Staging URL:* https://7tj3s7sw3e.us-east-2.awsapprunner.com
+
+*Production URL:* https://dqknemxmwb.us-east-2.awsapprunner.com
 
 There are several MCP client applications that can communicate with the MCP server, but this documentation covers only the MCP Inspector and the Claude Desktop application.
 
