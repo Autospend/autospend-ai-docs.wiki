@@ -165,6 +165,20 @@ Request Body (JSON)
 }
 ```
 
+Response Body (Stream<JSON>)
+
+```json
+
+{ "type": "text-block-open", "role": "agent" }
+{ "type": "text-block-item", value: "I will" }
+{ "type": "text-block-item", value: " check your" }
+{ "type": "text-block-item", value: " balance right away" }
+{ "type": "text-block-close" }
+
+{ "type": "error", "Some error during the streaming process" }
+
+```
+
 # MCP Server
 
 This is an API service built on the [MCP protocol](https://modelcontextprotocol.info/docs/introduction) using the [Python MCP SDK](https://github.com/modelcontextprotocol/python-sdk) and deployed behind a Starlette application on AWS App Runner.
