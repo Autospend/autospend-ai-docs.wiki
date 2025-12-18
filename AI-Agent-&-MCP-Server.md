@@ -36,7 +36,7 @@ This is an API service built using the FastAPI framework and deployed to AWS App
 
 **1. Fetch all chat sessions**
 
-`GET <base-url>/api/chats`
+`GET <base-url>/api/v1/chats`
 
 Example Response Body (JSON)
 
@@ -54,7 +54,7 @@ Example Response Body (JSON)
 
 **2. Fetch a chat session**
 
-`GET <base-url>/api/chats/<id:uuid>`
+`GET <base-url>/api/v1/chats/<id:uuid>`
 
 Example Response Body (JSON)
 
@@ -79,7 +79,7 @@ Example Response Body (JSON)
 
 **3. Create a chat session**
 
-`POST <base-url>/api/chats`
+`POST <base-url>/api/v1/chats`
 
 Request Body (JSON)
 
@@ -105,7 +105,7 @@ Example Response Body (JSON)
 
 **4. Update a chat session title**
 
-`PATCH <base-url>/api/chats/<id:uuid>/title`
+`PATCH <base-url>/api/v1/chats/<id:uuid>/title`
 
 Request Body (JSON)
 
@@ -132,7 +132,7 @@ Example Response Body (JSON)
 
 **5. Delete one or more a chat sessions**
 
-`DELETE <base-url>/api/chats`
+`DELETE <base-url>/api/v1/chats`
 
 Request Body (JSON)
 
@@ -154,7 +154,7 @@ Example Response Body (JSON)
 
 **6. Invoke the Autospend agent**
 
-`POST <base-url>/agent/call`
+`POST <base-url>/agent/v1/call`
 
 Request Body (JSON)
 
